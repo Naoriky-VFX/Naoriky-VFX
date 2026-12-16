@@ -1,0 +1,62 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Evandro Tavares: Engenheiro de IA e Full Stack Sênior. Agentes de IA, bots e sistemas completos, do código ao painel" width="100%" />
+</p>
+
+## Olá, eu sou o Evandro (Naoriky)
+
+Engenheiro de IA e desenvolvedor full stack, com mais de 14 anos programando. Construo e coloco em produção **agentes de IA, bots de WhatsApp, painéis, SaaS e automações**, do zero até o sistema rodando 24 horas.
+
+Também criei a **Família BSPA**, uma metodologia para fazer vários agentes de IA (Claude, Codex e Antigravity) trabalharem juntos num mesmo projeto.
+
+## Projetos em destaque
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Naoriky-VFX/BSPA"><img src="https://raw.githubusercontent.com/Naoriky-VFX/BSPA/main/assets/bspa-08-equipes.png" alt="Ilustração da BSPA 08" /></a>
+      <h3><a href="https://github.com/Naoriky-VFX/BSPA">Família BSPA 5.0</a></h3>
+      Metodologia com 8 níveis para construir software com agentes de IA, do agente sozinho até três IAs com equipes próprias. Tem seletor visual, ferramenta de terminal e manual em PDF.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Naoriky-VFX/NAORIKY-SELENE"><img src="https://raw.githubusercontent.com/Naoriky-VFX/NAORIKY-SELENE/main/docs/readme/selene-como-funciona.png" alt="Ilustração de como a SELENE funciona" /></a>
+      <h3><a href="https://github.com/Naoriky-VFX/NAORIKY-SELENE">SELENE</a></h3>
+      Agente de programação com IA no terminal e no VS Code. Lê o projeto, escreve o código e roda os testes. Extensão <a href="https://marketplace.visualstudio.com/items?itemName=naoriky.selene">SELENE CODE</a> publicada no Marketplace.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Naoriky-VFX/portfolio"><img src="https://raw.githubusercontent.com/Naoriky-VFX/portfolio/main/assets/readme/site.jpg" alt="Tela inicial do portfólio" /></a>
+      <h3><a href="https://portfolio.programer.site">Portfólio</a></h3>
+      Meu site, com carreira, capacidades e os projetos em produção. HTML, CSS e JavaScript puro.
+    </td>
+    <td width="50%" valign="top">
+      <h3>Em produção (código privado)</h3>
+      <ul>
+        <li><strong>Geralt</strong>: bot de IA para grupos de WhatsApp, com memória, pesquisa e painel completo.</li>
+        <li><strong>Atendente UBS</strong>: assistente de WhatsApp para unidade de saúde, integrado ao e-SUS.</li>
+        <li><strong>Assistente de Financiamento</strong>: pré-análise de crédito imobiliário com Python, PostgreSQL e n8n.</li>
+        <li><strong>Naoriky API</strong>: roteador de modelos de IA com painel de contas, custos e chaves.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+## Tecnologias
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img alt="n8n" src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
+  <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+</p>
+
+## Contato
+
+[Portfólio](https://portfolio.programer.site) · [LinkedIn](https://www.linkedin.com/in/evandro-tavares-154679330/) · [dev.to](https://dev.to/naoriky)
