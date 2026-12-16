@@ -37,12 +37,47 @@ Também criei a **Família BSPA**, uma metodologia para fazer vários agentes de
   </tr>
 </table>
 
-## Em produção (código privado)
+## Bots e sistemas em produção (código privado)
 
-- **Geralt**: bot de IA para grupos de WhatsApp, com memória, pesquisa e painel completo.
-- **Atendente UBS**: assistente de WhatsApp para unidade de saúde, integrado ao e-SUS.
-- **Assistente de Financiamento**: pré-análise de crédito imobiliário com Python, PostgreSQL e n8n.
-- **Naoriky API**: roteador de modelos de IA com painel de contas, custos e chaves.
+Projetos que rodam para pessoas reais. O código é privado; as conversas nas imagens são ilustrativas.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/bot-geralt.jpg" alt="Ilustração do Geralt" />
+      <h3>Geralt</h3>
+      Bot de IA para grupos de WhatsApp. Conversa como um amigo do grupo, lembra de cada pessoa, pesquisa com data, entende áudio, foto e vídeo e tem painel completo de controle.
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/bot-esus.jpg" alt="Ilustração do Atendente UBS" />
+      <h3>Atendente UBS</h3>
+      Atendimento de unidade de saúde pelo WhatsApp, integrado ao e-SUS. Confere o cadastro, mostra os horários livres de verdade e registra o pedido no painel da atendente.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/bot-financiamento.jpg" alt="Ilustração do Assistente de Financiamento" />
+      <h3>Assistente de Financiamento</h3>
+      Pré-análise de crédito imobiliário pelo WhatsApp para correspondente bancário: simulação nos bancos, documentos e acompanhamento até o contrato. Python, PostgreSQL e n8n.
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/bot-tifa.jpg" alt="Ilustração da Tifa" />
+      <h3>Tifa</h3>
+      Bot de IA amiga do grupo, gentil e educada, com o mesmo cérebro do Geralt e personalidade própria.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/d4builds.jpg" alt="Tela inicial do Horadrins D4 Builds" />
+      <h3>Horadrins D4 Builds</h3>
+      Site completo de Diablo 4: builds meta, lista de tiers, banco de dados do jogo, planejador de equipamento, tabelas de saque e mapa. Astro e Tailwind.
+    </td>
+    <td width="50%" valign="top">
+      <h3>Naoriky API</h3>
+      Roteador de modelos de IA com painel de contas, custos e chaves.
+    </td>
+  </tr>
+</table>
 
 ## Tecnologias
 
