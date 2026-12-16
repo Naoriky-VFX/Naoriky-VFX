@@ -30,16 +30,19 @@ Também criei a **Família BSPA**, uma metodologia para fazer vários agentes de
       Meu site, com carreira, capacidades e os projetos em produção. HTML, CSS e JavaScript puro.
     </td>
     <td width="50%" valign="top">
-      <h3>Em produção (código privado)</h3>
-      <ul>
-        <li><strong>Geralt</strong>: bot de IA para grupos de WhatsApp, com memória, pesquisa e painel completo.</li>
-        <li><strong>Atendente UBS</strong>: assistente de WhatsApp para unidade de saúde, integrado ao e-SUS.</li>
-        <li><strong>Assistente de Financiamento</strong>: pré-análise de crédito imobiliário com Python, PostgreSQL e n8n.</li>
-        <li><strong>Naoriky API</strong>: roteador de modelos de IA com painel de contas, custos e chaves.</li>
-      </ul>
+      <a href="https://github.com/Naoriky-VFX/horadrins-builds"><img src="assets/horadrins.jpg" alt="Tela inicial do site Diablo 4 Horadrins" /></a>
+      <h3><a href="https://naoriky-vfx.github.io/horadrins-builds/">Diablo 4 Horadrins</a></h3>
+      Site de builds de Diablo 4 e Path of Exile 2: centenas de builds de vários sites, separadas por site e por tier, com busca e os vídeos dos criadores. Atualizado automaticamente.
     </td>
   </tr>
 </table>
+
+## Em produção (código privado)
+
+- **Geralt**: bot de IA para grupos de WhatsApp, com memória, pesquisa e painel completo.
+- **Atendente UBS**: assistente de WhatsApp para unidade de saúde, integrado ao e-SUS.
+- **Assistente de Financiamento**: pré-análise de crédito imobiliário com Python, PostgreSQL e n8n.
+- **Naoriky API**: roteador de modelos de IA com painel de contas, custos e chaves.
 
 ## Tecnologias
 
