@@ -6,16 +6,16 @@
 
 Engenheiro de IA e desenvolvedor full stack, com mais de 14 anos programando. Construo e coloco em produção **agentes de IA, bots de WhatsApp, painéis, SaaS e automações**, do zero até o sistema rodando 24 horas.
 
-Também criei a **Família BSPA**, uma metodologia para fazer vários agentes de IA (Claude, Codex e Antigravity) trabalharem juntos num mesmo projeto.
+Também criei a **Metodologia BSPA**, que faz vários agentes de IA (Claude, Codex, Antigravity e OpenCode) trabalharem juntos num mesmo projeto.
 
 ## Projetos em destaque
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Naoriky-VFX/BSPA"><img src="https://raw.githubusercontent.com/Naoriky-VFX/BSPA/main/assets/bspa-08-equipes.png" alt="Ilustração da BSPA 08" /></a>
-      <h3><a href="https://github.com/Naoriky-VFX/BSPA">Família BSPA 5.0</a></h3>
-      Metodologia com 8 níveis para construir software com agentes de IA, do agente sozinho até três IAs com equipes próprias. Tem seletor visual, ferramenta de terminal e manual em PDF.
+      <a href="https://github.com/Naoriky-VFX/BSPA"><img src="https://raw.githubusercontent.com/Naoriky-VFX/BSPA/main/assets/bspa-hero.png" alt="Ilustração da Metodologia BSPA: o Claude lidera as equipes do Codex, do Antigravity e do OpenCode" /></a>
+      <h3><a href="https://github.com/Naoriky-VFX/BSPA">Metodologia BSPA</a></h3>
+      Doze metodologias para construir software com agentes de IA, do agente sozinho até três IAs de empresas diferentes, cada uma com a sua equipe. Testada com as IAs reais. Tem seletor visual em português e inglês, ferramenta de terminal, PDF e <a href="https://naoriky-vfx.github.io/BSPA/demo/neonflix/">demonstração ao vivo</a>.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Naoriky-VFX/NAORIKY-SELENE"><img src="https://raw.githubusercontent.com/Naoriky-VFX/NAORIKY-SELENE/main/docs/readme/selene-como-funciona.png" alt="Ilustração de como a SELENE funciona" /></a>
@@ -72,10 +72,7 @@ Projetos que rodam para pessoas reais. O código é privado; as conversas nas im
       <h3>Horadrins D4 Builds</h3>
       Site completo de Diablo 4: builds meta, lista de tiers, banco de dados do jogo, planejador de equipamento, tabelas de saque e mapa. Astro e Tailwind.
     </td>
-    <td width="50%" valign="top">
-      <h3>Naoriky API</h3>
-      Roteador de modelos de IA com painel de contas, custos e chaves.
-    </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
